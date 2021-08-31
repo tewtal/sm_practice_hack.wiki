@@ -1,0 +1,1 @@
+Need help? Practice Hack maintainers can be found in the [SM Speedrunning Discord](https://discord.gg/rT2fWZt). #smhacking
