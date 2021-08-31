@@ -1,6 +1,6 @@
 **Welcome to the sm_practice_hack wiki!**
 
-This is a WIP documentation of the practice hack source code. It is aimed at helping new contributors find their way around.
+This is a WIP documentation of the practice hack source code. It is aimed at helping new contributors find their way around. If you're looking for information about the practice hack's features, try the [Help](https://smpractice.speedga.me/help) page on the main website.
 
 * [[Walkthrough for creating new category presets from start to finish|Creating Category Presets]]
 * [[Descriptions of each ASM file in the src folder|SRC Folder Overview]]
