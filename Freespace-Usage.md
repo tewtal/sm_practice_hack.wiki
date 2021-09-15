@@ -9,8 +9,8 @@ Practice hack ORG sizes are very likely to change. Do not expect these values to
 
 ## Bank $80
 $CD8E-$FFC0, 3232h bytes free
-* $D000, 2D0h, **save.asm** " save start"
-* $D300, 1C4h, **infohud.asm** " infohud bank80 start"
+* $F800, 2D0h, **save.asm** " save start"
+* $FC00, 1C4h, **infohud.asm** " infohud bank80 start"
 * $F000, 46Bh, **presets.asm** " preset_start_gameplay start"
 
 
@@ -271,21 +271,21 @@ $8000-$FFFF, 8000h bytes free (unused music bank)
 * $D500, 2000h, **minimap.asm** " minimap bankDF start"
 
 
-## Bank $E0
+## Bank $F0
 $8000-$FFFF, 8000h bytes free
 * $8000, 2AE4h, **infohud.asm** " infohud start"
 
 
-## Banks $E1-$FD
+## Banks $E9-$EF
 \<empty\>
 * Various `incsrc preset_data.asm` orgs in **presets.asm**
 
 
-## Bank $FE
+## Bank $F1
 $8000-$FFFF, 8000h bytes free
 * $8000, 65DBh, **mainmenu.asm** (presets/prkd_menu.asm)
 
 
-## Bank $FF
+## Bank $F2
 $8000-$FFFF, 8000h bytes free
 * $8000, 39DDh, **mainmenu.asm** (presets/allbosskpdr_menu.asm)
