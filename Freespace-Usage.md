@@ -271,14 +271,14 @@ $8000-$FFFF, 8000h bytes free (unused music bank)
 * $D500, 2000h, **minimap.asm** " minimap bankDF start"
 
 
-## Bank $F0
-$8000-$FFFF, 8000h bytes free
-* $8000, 2AE4h, **infohud.asm** " infohud start"
-
-
 ## Banks $E9-$EF
 \<empty\>
 * Various `incsrc preset_data.asm` orgs in **presets.asm**
+
+
+## Bank $F0
+$8000-$FFFF, 8000h bytes free
+* $8000, 2AE4h, **infohud.asm** " infohud start"
 
 
 ## Bank $F1
