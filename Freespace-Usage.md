@@ -11,20 +11,20 @@ Practice hack ORG sizes are very likely to change. Do not expect these values to
 $CD8E-$FFC0, 3232h bytes free
 * $F800, 2D0h, **save.asm** " save start"
 * $FC00, 1C4h, **infohud.asm** " infohud bank80 start"
-* $F000, 46Bh, **presets.asm** " preset_start_gameplay start"
+* $F000, 1C4h, **presets.asm** " preset_start_gameplay start"
 
 
 ## Bank $81
 $EF1A-$FF00, FE6h bytes free
 $FF60-$FFFF, A0h bytes free
 * $EF20, 8Dh, **spriteprio.asm** " spriteprio start"
-* $F000, 288h, **init.asm** " init start"
+* $F000, F6h, **init.asm** " init start"
 
 
 ## Bank $82
 $F70F-$FFFF, 8F1h bytes free
 * $F70F, 84h, **minimap.asm** " minimap bank82 start"
-* $FA00, 21Ah, **presets.asm** " presets start"
+* $FA00, 209h, **presets.asm** " presets start"
 
 
 ## Bank $83
@@ -34,14 +34,15 @@ $AD66-$FFFF, 529Ah bytes free
 
 ## Bank $84
 $EFD3-$FFFF, 102Dh bytes free
-* $EFD9, 11h, **fanfare.asm** " fanfare restore start"
+* $EFD9, 68h, **fanfare.asm** " fanfare restore start"
 
 
 ## Bank $85
 $9643-$FFFF, 69BDh bytes free
-* $A000, 258h, **gamemode.asm** " gamemode start"
+* $F800, 1E3h, **gamemode.asm** " gamemode start"
 * $FE00, 14h, **menu.asm** " menu bank85 start"
-* $FF00, 40h, fanfare.asm " fanfare start"
+* $FF00, 40h, **fanfare.asm** " fanfare start"
+* $9643, 18Ch, **fanfare.asm** " fanfare message start"
 
 
 ## Bank $86
@@ -239,7 +240,7 @@ $FD00-$FFFF, 300h bytes free
 
 ## Bank $B8
 \<empty\>
-* $8000, 6E28h, **menu.asm** " menu start"
+* $8000, 4C79h, **menu.asm** " menu start"
 
 
 ## Banks $B9-$C1
@@ -278,14 +279,15 @@ $8000-$FFFF, 8000h bytes free (unused music bank)
 
 ## Bank $F0
 $8000-$FFFF, 8000h bytes free
-* $8000, 2AE4h, **infohud.asm** " infohud start"
+* $8000, 2150h, **infohud.asm** " infohud start"
+* $F000, 8ADh, **spritefeat.asm** " spritefeat start"
 
 
 ## Bank $F1
 $8000-$FFFF, 8000h bytes free
-* $8000, 65DBh, **mainmenu.asm** (presets/prkd_menu.asm)
+* $8000, 6752h, **mainmenu.asm** (presets/prkd_menu.asm)
 
 
 ## Bank $F2
 $8000-$FFFF, 8000h bytes free
-* $8000, 39DDh, **mainmenu.asm** (presets/allbosskpdr_menu.asm)
+* $8000, 6ADEh, **mainmenu.asm** (presets/gtclassic_menu.asm)
