@@ -25,8 +25,7 @@ The next file to edit is mainmenu.asm, and there are six places that need attent
 
 ## Extra Notes
 * You must start a preset in the room BEFORE the thing you want to practice. Presets delete enemies (by default) in the room when they load.
-* Presets that start on Ceres will have a broken elevator room in the escape.
 * The practice menu fits 21 presets per segment comfortably, or 23 if you don't mind crossing the border. Any more than that will be off-screen.
-* Menu items can contain spaces, uppercase, lowercase, numbers, and the following symbols:  `! . - , ? # ( ) ' %`
-* Menu headers are limited to spaces, uppercase, numbers and the following symbols:  `! . - , ?`
+* Menu items can contain spaces, uppercase, lowercase, numbers, and the following symbols:  `! . - , ? # ( ) ' % $`
+* Menu headers are limited to spaces, uppercase, numbers and the following symbols:  `! . - , ? # ( ) ' %`
 * Max of 26 characters per line.
