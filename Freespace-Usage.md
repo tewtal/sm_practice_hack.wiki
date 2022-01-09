@@ -250,7 +250,7 @@ $FD00-$FFFF, 300h bytes free
 
 
 ## Bank $C2
-$B22E-$FFFF, 4DD2h bytes free
+\<full\>
 
 
 ## Banks $C3-$CD
