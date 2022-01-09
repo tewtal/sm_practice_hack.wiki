@@ -9,40 +9,39 @@ Practice hack ORG sizes are very likely to change. Do not expect these values to
 
 ## Bank $80
 $CD8E-$FFC0, 3232h bytes free
-* $F800, 2D0h, **save.asm** " save start"
-* $FC00, 1C4h, **infohud.asm** " infohud bank80 start"
-* $F000, 1C4h, **presets.asm** " preset_start_gameplay start"
+* $F800, 357h, **save.asm** " save start"
+* $FC00, 21Ch, **infohud.asm** " infohud bank80 start"
+* $F000, 2CBh, **presets.asm** " preset_start_gameplay start"
 
 
 ## Bank $81
 $EF1A-$FF00, FE6h bytes free
 $FF60-$FFFF, A0h bytes free
-* $EF20, 8Dh, **spriteprio.asm** " spriteprio start"
-* $F000, F6h, **init.asm** " init start"
+* $EF20, 8Ch, **spriteprio.asm** " spriteprio start"
+* $F000, 145h, **init.asm** " init start"
 
 
 ## Bank $82
 $F70F-$FFFF, 8F1h bytes free
 * $F70F, 84h, **minimap.asm** " minimap bank82 start"
-* $FA00, 209h, **presets.asm** " presets start"
+* $FA00, 27Eh, **presets.asm** " presets start"
 
 
 ## Bank $83
 $AD66-$FFFF, 529Ah bytes free
-* $B000, D2h, **rng.asm** " rng start"
+* $B000, EBh, **rng.asm** " rng start"
 
 
 ## Bank $84
 $EFD3-$FFFF, 102Dh bytes free
-* $EFD9, 68h, **fanfare.asm** " fanfare restore start"
 
 
 ## Bank $85
 $9643-$FFFF, 69BDh bytes free
-* $F800, 1E3h, **gamemode.asm** " gamemode start"
-* $FE00, 14h, **menu.asm** " menu bank85 start"
-* $FF00, 40h, **fanfare.asm** " fanfare start"
-* $9643, 18Ch, **fanfare.asm** " fanfare message start"
+* $9643, 18Bh, **fanfare.asm** " fanfare message start"
+* $F800, 233h, **gamemode.asm** " gamemode start"
+* $FD00, 2Ch, **menu.asm** " menu bank85 start"
+* $FE00, B7h, **fanfare.asm** " fanfare start"
 
 
 ## Bank $86
@@ -51,7 +50,6 @@ $F4A6-$FFFF, B5Ah bytes free
 
 ## Bank $87
 $C964-$FFFF, 369Ch bytes free
-* $D000, 96h, **misc.asm** " misc start"
 
 
 ## Bank $88
@@ -76,6 +74,7 @@ $F3E9-$FFFF, C17h bytes free
 
 ## Bank $8D
 $FFF1-$FFFF, Fh bytes free
+* $FFF1, 9h, **misc.asm ** " misc bank8D start"
 
 
 ## Bank $8E
@@ -84,11 +83,13 @@ $E600-$FFFF, 1A00h bytes free
 
 ## Bank $8F
 $E99B-$FFFF, 1665h bytes free
+* $EA00, 3Ah, **misc.asm** " misc bank8F start"
 
 
 ## Bank $90
 $F63A-$FFFF, 9C6h bytes free
-* $F640, D4h, **minimap.asm " minimap bank90 start"
+* $F640, D3h, **minimap.asm " minimap bank90 start"
+* $F800, 1DDh, **misc.asm " misc bank90 start"
 
 
 ## Bank $91
@@ -157,21 +158,22 @@ $F1AB-$FFFF, E55h bytes free
 
 ## Bank $A4
 $F6BF-$FFFF, 941h bytes free
-* $F700, 15h, **rng.asm** " crocomire rng start"
+* $F700, 14h, **rng.asm** " crocomire rng start"
 
 
 ## Bank $A5
 $F95A-$FFFF, 6A6h bytes free
-* $F960, 18h, **rng.asm** " draygon rng start"
+* $FA00, 17h, **rng.asm** " draygon rng start"
 
 
 ## Bank $A6
 $FEBC-$FFFF, 144h bytes free
+* $FEC0, 64h, **rng.asm** " ridley rng start"
 
 
 ## Bank $A7
 $FF82-$FFFF, 7Eh bytes free
-* $FFB6, Dh, **rng.asm** " kraid rng start"
+* $FFB6, Ch, **rng.asm** " kraid rng start"
 
 
 ## Bank $A8
@@ -240,7 +242,7 @@ $FD00-$FFFF, 300h bytes free
 
 ## Bank $B8
 \<empty\>
-* $8000, 4C79h, **menu.asm** " menu start"
+* $8000, 4B5Dh, **menu.asm** " menu start"
 
 
 ## Banks $B9-$C1
@@ -279,15 +281,10 @@ $8000-$FFFF, 8000h bytes free (unused music bank)
 
 ## Bank $F0
 $8000-$FFFF, 8000h bytes free
-* $8000, 2150h, **infohud.asm** " infohud start"
-* $F000, 8ADh, **spritefeat.asm** " spritefeat start"
+* $8000, 2860h, **infohud.asm** " infohud start"
+* $E000, C4Dh, **spritefeat.asm** " spritefeat start"
 
 
-## Bank $F1
+## Bank $F1-$F2
 $8000-$FFFF, 8000h bytes free
-* $8000, 6752h, **mainmenu.asm** (presets/prkd_menu.asm)
-
-
-## Bank $F2
-$8000-$FFFF, 8000h bytes free
-* $8000, 6ADEh, **mainmenu.asm** (presets/gtclassic_menu.asm)
+* Various `incsrc preset_menu.asm` orgs in **presets.asm**
