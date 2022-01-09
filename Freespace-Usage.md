@@ -249,11 +249,7 @@ $FD00-$FFFF, 300h bytes free
 \<full\>
 
 
-## Bank $C2
-\<full\>
-
-
-## Banks $C3-$CD
+## Bank $C2-$CD
 \<full\>
 
 
