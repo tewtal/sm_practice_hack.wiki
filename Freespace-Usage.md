@@ -4,14 +4,14 @@ This page documents the available freespace in the vanilla SM rom, as well as th
 Vanilla SM Freespace Address Range, Size (in hex bytes)
 * Practice Hack ORG Address, Approximate Size (in hex bytes), Filename " debug print text"
 
-Practice hack ORG sizes are very likely to change. Do not expect these values to be updated here. Add `PAUSE` to the end of the build script to read the debug print text and determine exact sizes.
+Practice hack ORG sizes are very likely to change. Do not expect these values to be updated here. Add `PAUSE` to the end of the build script to read the debug print text and determine exact sizes. TinyStates uses the most freespace.
 
 
 ## Bank $80
 $CD8E-$FFC0, 3232h bytes free
 * $E000, 1BBh, **crash.asm** " crash handler bank80 start"
 * $F000, 3C6h, **presets.asm** " presets bank80 start"
-* $F700, 580h, **save.asm** " save start"
+* $F700, 580h, **tinystates.asm** " tinysave start"
 * $FD00, 215h, **infohud.asm** " infohud bank80 start"
 * $FF80, 10h, **cutscenes.asm** " cutscenes bank80 start"
 
