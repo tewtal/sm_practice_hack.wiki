@@ -9,10 +9,11 @@ Practice hack ORG sizes are very likely to change. Do not expect these values to
 
 ## Bank $80
 $CD8E-$FFC0, 3232h bytes free
-* $E000, 1BBh, **crash.asm** " crash handler bank80 start"
+* $E000, 1BCh, **crash.asm** " crash handler bank80 start"
 * $F000, 3C6h, **presets.asm** " presets bank80 start"
-* $F700, 580h, **tinystates.asm** " tinysave start"
-* $FD00, 215h, **infohud.asm** " infohud bank80 start"
+* $F600, 42Fh, **save.asm** " save start"
+* $F600, 580h, **tinystates.asm** " tinysave start"
+* $FD00, 216h, **infohud.asm** " infohud bank80 start"
 * $FF80, 10h, **cutscenes.asm** " cutscenes bank80 start"
 
 
@@ -25,7 +26,7 @@ $FF60-$FFFF, A0h bytes free
 
 ## Bank $82
 $F70F-$FFFF, 8F1h bytes free
-* $F70F, 8Bh, **minimap.asm** " minimap bank82 start"
+* $F70F, 8Ch, **minimap.asm** " minimap bank82 start"
 * $F800, 32h, **layout.asm** " layout bank82 start"
 * $FA00, 31Eh, **presets.asm** " presets bank82 start"
 * $FE00, 9Ch, **tinystates.asm** " tinysave bank82 start"
@@ -44,9 +45,9 @@ $EFD3-$FFFF, 102Dh bytes free
 ## Bank $85
 $9643-$FFFF, 69BDh bytes free
 * $9643, 18Bh, **fanfare.asm** " fanfare message start"
-* $C000, 141Fh, **mainmenu.asm** " mainmenu InfoHUD start"
-* $F800, 2E8h, **gamemode.asm** " gamemode start"
-* $FD00, 2Bh, **menu.asm** " menu bank85 start"
+* $C000, 1439h, **mainmenu.asm** " mainmenu InfoHUD start"
+* $F800, 2D5h, **gamemode.asm** " gamemode start"
+* $FD00, 2Ch, **menu.asm** " menu bank85 start"
 * $FE00, DCh, **fanfare.asm** " fanfare start"
 
 
@@ -64,8 +65,8 @@ $EE32-$FFFF, 11CEh bytes free
 
 ## Bank $89
 $AEFD-$FFFF, 5103h bytes free
-* $B000, 2097h, " menu start"
-* $D098, D88h, " crash handler bank89 start"
+* $B000, 20C6h, " menu start"
+* $D0C6, CEAh, " crash handler bank89 start"
 
 
 ## Bank $8A
@@ -98,7 +99,7 @@ $E99B-$FFFF, 1665h bytes free
 
 ## Bank $90
 $F63A-$FFFF, 9C6h bytes free
-* $F640, C7h, **minimap.asm " minimap bank90 start"
+* $F640, C8h, **minimap.asm " minimap bank90 start"
 * $F800, 23Ah, **misc.asm " misc bank90 start"
 
 
@@ -234,7 +235,7 @@ $FEAA-$FFFF, 156h bytes free
 
 ## Bank $B3
 $ED77-$FFFF, 1289h bytes free
-* $F000, 876h, **mainmenu.asm** " mainmenu GameMenu start"
+* $F000, 93Fh, **mainmenu.asm** " mainmenu GameMenu start"
 
 
 ## Bank $B4
@@ -255,7 +256,7 @@ $FD00-$FFFF, 300h bytes free
 
 ## Bank $B8
 \<empty\>
-* $8000, 2151h, **mainmenu.asm** " mainmenu start"
+* $8000, 29EAh, **mainmenu.asm** " mainmenu start"
 
 
 ## Banks $B9-$C1
@@ -295,7 +296,7 @@ $8000-$FFFF, 8000h bytes free (unused music bank)
 
 ## Bank $F0
 \<empty\>
-* $8000, 2AA0h, **infohud.asm** " infohud start"
+* $8000, 2BB2h, **infohud.asm** " infohud start"
 * $E000, CCBh, **spritefeat.asm** " spritefeat start"
 
 
