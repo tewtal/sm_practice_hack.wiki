@@ -12,7 +12,7 @@ $CD8E-$FFC0, 3232h bytes free
 * $E000, 1BCh, **crash.asm** " crash handler bank80 start"
 * $F000, 3DAh, **presets.asm** " presets bank80 start"
 * $F600, 42Fh, **save.asm** " save start"
-* $F600, 580h, **tinystates.asm** " tinysave start"
+* $F600, 628h, **tinystates.asm** " tinysave start"
 * $FD00, 216h, **infohud.asm** " infohud bank80 start"
 * $FF80, 11h, **cutscenes.asm** " cutscenes bank80 start"
 
@@ -29,7 +29,7 @@ $F70F-$FFFF, 8F1h bytes free
 * $F70F, 8Ch, **minimap.asm** " minimap bank82 start"
 * $F800, 33h, **layout.asm** " layout bank82 start"
 * $FA00, 33Ch, **presets.asm** " presets bank82 start"
-* $FE00, 9Ch, **tinystates.asm** " tinysave bank82 start"
+* $FE00, 9Dh, **tinystates.asm** " tinysave bank82 start"
 
 
 ## Bank $83
