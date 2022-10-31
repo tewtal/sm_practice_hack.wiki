@@ -10,32 +10,32 @@ Practice hack ORG sizes are very likely to change. Do not expect these values to
 ## Bank $80
 $CD8E-$FFC0, 3232h bytes free
 * $E000, 1BCh, **crash.asm** " crash handler bank80 start"
-* $F000, 3C6h, **presets.asm** " presets bank80 start"
+* $F000, 3DAh, **presets.asm** " presets bank80 start"
 * $F600, 42Fh, **save.asm** " save start"
 * $F600, 580h, **tinystates.asm** " tinysave start"
 * $FD00, 216h, **infohud.asm** " infohud bank80 start"
-* $FF80, 10h, **cutscenes.asm** " cutscenes bank80 start"
+* $FF80, 11h, **cutscenes.asm** " cutscenes bank80 start"
 
 
 ## Bank $81
 $EF1A-$FF00, FE6h bytes free
 $FF60-$FFFF, A0h bytes free
-* $EF20, 8Ch, **spriteprio.asm** " spriteprio start"
-* $F000, 160h, **init.asm** " init start"
+* $EF20, 8Dh, **spriteprio.asm** " spriteprio start"
+* $F000, 16Dh, **init.asm** " init start"
 
 
 ## Bank $82
 $F70F-$FFFF, 8F1h bytes free
 * $F70F, 8Ch, **minimap.asm** " minimap bank82 start"
-* $F800, 32h, **layout.asm** " layout bank82 start"
-* $FA00, 31Eh, **presets.asm** " presets bank82 start"
+* $F800, 33h, **layout.asm** " layout bank82 start"
+* $FA00, 33Ch, **presets.asm** " presets bank82 start"
 * $FE00, 9Ch, **tinystates.asm** " tinysave bank82 start"
 
 
 ## Bank $83
 $AD66-$FFFF, 529Ah bytes free
-* $B000, 147h, **rng.asm** " rng start"
-* $B400, 87Dh, **custompresets.asm** " custompresets start"
+* $B000, 148h, **rng.asm** " rng start"
+* $B400, 8DBh, **custompresets.asm** " custompresets start"
 
 
 ## Bank $84
@@ -44,7 +44,7 @@ $EFD3-$FFFF, 102Dh bytes free
 
 ## Bank $85
 $9643-$FFFF, 69BDh bytes free
-* $9643, 18Bh, **fanfare.asm** " fanfare message start"
+* $9643, 18Ch, **fanfare.asm** " fanfare message start"
 * $C000, 1439h, **mainmenu.asm** " mainmenu InfoHUD start"
 * $F800, 2D5h, **gamemode.asm** " gamemode start"
 * $FD00, 2Ch, **menu.asm** " menu bank85 start"
@@ -61,6 +61,7 @@ $C964-$FFFF, 369Ch bytes free
 
 ## Bank $88
 $EE32-$FFFF, 11CEh bytes free
+* $F000, 4AEh, " cutscenes bank88 start"
 
 
 ## Bank $89
@@ -75,8 +76,8 @@ $E980-$FFFF, 1680h bytes free
 
 ## Bank $8B
 $F754-$FFFF, 8ACh bytes free
-* $F800, D2h, **cutscenes.asm** " cutscenes start"
-* $FA00, 13Fh, **misc.asm** " misc bank8B start"
+* $F800, D3h, **cutscenes.asm** " cutscenes start"
+* $FA00, 140h, **misc.asm** " misc bank8B start"
 
 
 ## Bank $8C
@@ -85,7 +86,7 @@ $F3E9-$FFFF, C17h bytes free
 
 ## Bank $8D
 $FFF1-$FFFF, Fh bytes free
-* $FFF1, 9h, **misc.asm ** " misc bank8D start"
+* $FFF1, Ah, **misc.asm ** " misc bank8D start"
 
 
 ## Bank $8E
@@ -100,7 +101,7 @@ $E99B-$FFFF, 1665h bytes free
 ## Bank $90
 $F63A-$FFFF, 9C6h bytes free
 * $F640, C8h, **minimap.asm " minimap bank90 start"
-* $F800, 23Ah, **misc.asm " misc bank90 start"
+* $F800, 20Fh, **misc.asm " misc bank90 start"
 
 
 ## Bank $91
@@ -153,7 +154,7 @@ $F740-$FFFF, 8C0h bytes free
 
 ## Bank $A0
 $F9D3-$FFFF, 62Dh bytes free
-* $FFD0, 29h, **misc.asm** " misc bankA0 start"
+* $FFD0, 2Ah, **misc.asm** " misc bankA0 start"
 
 
 ## Bank $A1
@@ -170,22 +171,22 @@ $F1AB-$FFFF, E55h bytes free
 
 ## Bank $A4
 $F6BF-$FFFF, 941h bytes free
-* $F700, 14h, **rng.asm** " crocomire rng start"
+* $F700, 3Ch, **rng.asm** " crocomire rng start"
 
 
 ## Bank $A5
 $F95A-$FFFF, 6A6h bytes free
-* $FA00, 17h, **rng.asm** " draygon rng start"
+* $FA00, 29h, **rng.asm** " draygon rng start"
 
 
 ## Bank $A6
 $FEBC-$FFFF, 144h bytes free
-* $FEC0, 6Ah, **rng.asm** " ridley rng start"
+* $FEC0, 6Bh, **rng.asm** " ridley rng start"
 
 
 ## Bank $A7
 $FF82-$FFFF, 7Eh bytes free
-* $FFB6, 21h, **rng.asm** " kraid rng start"
+* $FFB6, 49h, **rng.asm** " kraid rng start"
 
 
 ## Bank $A8
@@ -194,7 +195,7 @@ $F9BE-$FFFF, 642h bytes free
 
 ## Bank $A9
 $FB70-$FFFF, 490h bytes free
-* $FBC0, 2ECh, **cutscenes.asm** " cutscenes MB start"
+* $FBC0, 35Ah, **cutscenes.asm** " cutscenes MB start"
 
 
 ## Bank $AA
@@ -284,37 +285,53 @@ $8000-$FFFF, 8000h bytes free (unused music bank)
 * $D500, 2000h, **minimap.asm** " minimap bankDF start"
 
 
+## Banks $E0-$E7
+\<empty\>
+
+
 ## Banks $E8-$EA
 \<empty\>
-* $8800, 25800h, **tilegraphics.asm** " raw tile tables crossbank start"
+* $8800, 15800h, **tilegraphics.asm** " raw tile tables crossbank start"
 
 
 ## Banks $EA-$EE
 \<empty\>
-* $E000, 24DEFh, **presets.asm** " preset data crossbank start"
+* $E000, 24DFCh, **presets.asm** " preset data crossbank start"
+
+
+## Bank $EF
+\<empty\>
 
 
 ## Bank $F0
 \<empty\>
 * $8000, 2BB2h, **infohud.asm** " infohud start"
-* $E000, CCBh, **spritefeat.asm** " spritefeat start"
+* $E000, ECCh, **spritefeat.asm** " spritefeat start"
 
 
 ## Bank $F1
 \<empty\>
-* $8000, 69BDh, **presets.asm** " preset menu bankF1 start"
+* $8000, 69BEh, **presets.asm** " preset menu bankF1 start"
 
 
 ## Bank $F2
 \<empty\>
-* $8000, 77D2h, **presets.asm** " preset menu bankF2 start"
+* $8000, 77D3h, **presets.asm** " preset menu bankF2 start"
+
+
+## Bank $F3
+\<empty\>
 
 
 ## Bank $F4
 \<empty\>
-* $8000, 567Bh, **tilegraphics.asm** " tilegraphics start"
+* $8000, 567Ch, **tilegraphics.asm** " tilegraphics start"
 
 
 ## Banks $F4-$FE
 \<empty\>
 * $D800, 52800h, **tilegraphics.asm** " raw tiles crossbank start"
+
+
+## Bank $FF
+\<empty\>
