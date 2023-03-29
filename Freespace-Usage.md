@@ -154,13 +154,13 @@ $F740-$FFFF, 8C0h bytes free
 
 
 ## Bank $A0
-$F9D3-$FFFF, 62Dh bytes free
+$F7D3-$FFFF, 82Dh bytes free
 * $FFD0, 2Ah, **misc.asm** " misc bankA0 start"
 
 
 ## Bank $A1
 $EBD1-$FFFF, 142Fh bytes free
-* $EBD1, <100h, **layout.asm " layout bankA1 start"
+* $EBD1, <100h, **layout.asm** " layout bankA1 start"
 
 
 ## Bank $A2
