@@ -134,6 +134,7 @@ $FC20-$FFFF, 3E0h bytes free
 
 
 ## Bank $9B
+$CBFB-$DFFF, 1405h bytes free
 $FDA0-$FFFF, 260h bytes free
 
 
