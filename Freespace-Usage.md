@@ -19,6 +19,7 @@ $CD8E-$FFC0, 3232h bytes free
 
 ## Bank $81
 $EF1A-$FF00, FE6h bytes free
+
 $FF60-$FFFF, A0h bytes free
 * $EF20, 8Dh, **spriteprio.asm** " spriteprio start"
 * $F000, 177h, **init.asm** " init start"
@@ -135,6 +136,7 @@ $FC20-$FFFF, 3E0h bytes free
 
 ## Bank $9B
 $CBFB-$DFFF, 1405h bytes free
+
 $FDA0-$FFFF, 260h bytes free
 
 
